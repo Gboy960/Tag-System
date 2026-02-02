@@ -1,0 +1,23 @@
+SIM800L:
+TX --> ESP32 PIN5
+RX --> 1KOhm --> ESP32 PIN4
+RX --> 2KOhm --> GND
+
+OLED Display (EC11 Rotary Encoder with Push Button)
+CLK (TRA) → GPIO 8
+DT (TRB) → GPIO 9
+SW (PSH) → GPIO 10
+
+SDA → GPIO 6
+SCL → GPIO 7
+
+RC522 RFID Module (SPI)
+SDA → GPIO 15
+SCK → GPIO 14 Changed to 18
+MOSI → GPIO 13
+MISO → GPIO 12
+IRQ → (optional, unused for now)
+RST → GPIO 11
+
+
+

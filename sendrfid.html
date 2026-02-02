@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <title>TEST Attendance System</title>
+</head>
+<body>
+    <div class="container my-5">
+        <h1>Send Test RFID on Attendance System</h1>
+        <form action="attendance.php" method="POST">
+            <div class="form-group">
+                <label for="rfid_code">Enter RFID Code:</label>
+                <input type="text" class="form-control" name="rfid_code" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <a href="index.php" class="btn btn-secondary">Home</a>
+        </form>
+    </div>
+</body>
+</html>
